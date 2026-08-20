@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Guía de destinos</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f6f8;
+    color: #222;
+}
+
+header {
+    background: #0757d5;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 28px;
+}
+
+header p {
+    margin-top: 8px;
+}
+
+.contenedor {
+    max-width: 900px;
+    margin: 25px auto;
+    padding: 0 15px;
+}
+
+.buscar {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    font-size: 16px;
+    box-sizing: border-box;
+    margin-bottom: 20px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.tarjeta {
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,.08);
+}
+
+.icono {
+    font-size: 35px;
+}
+
+.tarjeta h2 {
+    margin: 10px 0;
+}
+
+.direccion {
+    color: #666;
+    line-height: 1.4;
+}
+
+.boton {
+    display: block;
+    text-align: center;
+    background: #0757d5;
+    color: white;
+    text-decoration: none;
+    padding: 13px;
+    border-radius: 10px;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+.boton:hover {
+    background: #0645aa;
+}
+
+@media (max-width: 650px) {
+    .grid {
+        grid-template-columns: 1fr;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>📍 Guía de destinos</h1>
+    <p>Encontrá tu destino y descubrí cómo llegar</p>
+</header>
+
+<div class="contenedor">
+
+<input
+    type="text"
+    id="buscar"
+    class="buscar"
+    placeholder="🔎 Buscar un lugar..."
+>
+
+<div class="grid" id="lugares">
+
+<!-- TERMINAL -->
+
+<div class="tarjeta">
+    <div class="icono">🚌</div>
+
+    <h2>Terminal de colectivos</h2>
+
+    <div class="direccion">
+        Belgrano 2910, Santa Fe
+    </div>
+
+    <a
+        class="boton"
+        href="https://www.google.com/maps/dir/?api=1&destination=Belgrano%202910%2C%20Santa%20Fe"
+        target="_blank"
+    >
+        🧭 Cómo llegar
+    </a>
+</div>
+
+
+<!-- ESCUELA -->
+
+<div class="tarjeta">
+    <div class="icono">🎓</div>
+
+    <h2>Escuela N.º 90 — Evento</h2>
+
+    <div class="direccion">
+        C. Castañeda 1353, Santa Fe
+    </div>
+
+    <a
+        class="boton"
+        href="https://www.google.com/maps/dir/?api=1&destination=C.%20Casta%C3%B1eda%201353%2C%20Santa%20Fe"
+        target="_blank"
+    >
+        🧭 Cómo llegar
+    </a>
+</div>
+
+
+<!-- ALOJAMIENTO -->
+
+<div class="tarjeta">
+    <div class="icono">🏨</div>
+
+    <h2>Club de Campo del Sol</h2>
+
+    <div class="direccion">
+        Alojamiento
+    </div>
+
+    <a
+        class="boton"
+        href="https://maps.app.goo.gl/vg6WB7Cdqzghvgq59"
+        target="_blank"
+    >
+        🧭 Cómo llegar
+    </a>
+</div>
+
+
+<!-- BIBLIOTECA -->
+
+<div class="tarjeta">
+    <div class="icono">📚</div>
+
+    <h2>Biblioteca</h2>
+
+    <div class="direccion">
+        San Martín 1419, San José del Rincón
+    </div>
+
+    <a
+        class="boton"
+        href="https://www.google.com/maps/dir/?api=1&destination=San%20Mart%C3%ADn%201419%2C%20San%20Jos%C3%A9%20del%20Rinc%C3%B3n"
+        target="_blank"
+    >
+        🧭 Cómo llegar
+    </a>
+</div>
+
+
+<!-- PEÑA -->
+
+<div class="tarjeta">
+    <div class="icono">🎭</div>
+
+    <h2>Peña y Recreación Multiespacio</h2>
+
+    <div class="direccion">
+        C. Cam. Real Sta. Rosa 2258, San José del Rincón
+    </div>
+
+    <a
+        class="boton"
+        href="https://www.google.com/maps/dir/?api=1&destination=C.%20Cam.%20Real%20Sta.%20Rosa%202258%2C%20San%20Jos%C3%A9%20del%20Rinc%C3%B3n"
+        target="_blank"
+    >
+        🧭 Cómo llegar
+    </a>
+</div>
+
+
+<!-- PLAZA -->
+
+<div class="tarjeta">
+    <div class="icono">🌳</div>
+
+    <h2>Plaza Brigadier López</h2>
+
+    <div class="direccion">
+        Santa Rosa, Castañeda, Garay y San Martín,
+        San José del Rincón
+    </div>
+
+    <a
+        class="boton"
+        href="https://www.google.com/maps/dir/?api=1&destination=Plaza%20Brigadier%20L%C3%B3pez%2C%20San%20Jos%C3%A9%20del%20Rinc%C3%B3n"
+        target="_blank"
+    >
+        🧭 Cómo llegar
+    </a>
+</div>
+
+</div>
+</div>
+
+
+<script>
+
+const buscador = document.getElementById("buscar");
+const lugares = document.querySelectorAll(".tarjeta");
+
+buscador.addEventListener("input", function() {
+
+    const texto = this.value.toLowerCase();
+
+    lugares.forEach(function(lugar) {
+
+        if (lugar.innerText.toLowerCase().includes(texto)) {
+            lugar.style.display = "";
+        } else {
+            lugar.style.display = "none";
+        }
+
+    });
+
+});
+
+</script>
+
+</body>
+</html>
